@@ -1,0 +1,12 @@
+# URLS o RSS fedds de las principales webs de noticias en españa
+el pais:
+  rss: "https://elpais.com/rss/elpais/portada.xml"
+  
+el mundo:
+  rss: "https://www.elmundo.es/rss/portada.xml"
+
+abc:
+  rss: "https://www.abc.es/rss/feeds/abcPortada.xml"
+  
+lavanguardia:
+  rss: "https://www.lavanguardia.com/mvc/feed/rss/home"
